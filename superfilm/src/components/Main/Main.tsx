@@ -52,7 +52,7 @@ const Main = () => {
         <div id="servicos" className={main["sobre"]}>
           <div className={main["sobre__texts"]}>
             <h3>Nossos serviços</h3>
-            <h4>Aplicação de película (insulfilm) para carros.</h4>
+            <h4>Aplicação de película para carros.</h4>
             <p>
               Se você procura uma empresa especializada em instalação de película automotiva em Florianópolis, oferecemos películas de alta qualidade para proteção solar, redução de calor, com 99% de bloqueio dos raios UV, e até 94% de rejeição do IR, mais privacidade e conforto para o seu veículo. Trabalhamos com películas profissionais e de alta performance, como as linhas Nano Cerâmica e Nano Carbono, com garantia vitalícia e que garantem uma alta proteção térmica com ótima visibilidade de dentro para fora. Instalação realizada por quem está há mais de 14 anos no mercado.
             </p>
@@ -63,7 +63,7 @@ const Main = () => {
             </h4>
             <p>
               Se você está a procurando por uma empresa com um ótimo custo
-              benefício para fazer serviço de instalação de insulfilm em
+              benefício para fazer serviço de instalação de película em
               Floripa, com uma grande variedade de opções de window film de controle
               solar para diversas finalidades, como redução de calor, proteção
               de raios UV, privacidade e segurança, podemos ser a solução,
@@ -81,7 +81,7 @@ const Main = () => {
               O melhor negócio para uma empresa, na maioria das vezes é optar
               por um profissional que garante qualidade nos serviços, com
               responsabilidade e confiança, se você está procurando por uma
-              terceirização de instalação de insulfilm, basta entrar em contato,
+              terceirização de instalação de película, basta entrar em contato,
               já atendemos algumas empresas em Florianópolis, como a
               concessionária da Chevrolet (Metronorte), Fiat (Repecon), Peugeot
               (Santa Fé), Toyota (Hai), entre outras na região de Florianopolis.
